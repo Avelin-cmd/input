@@ -1,0 +1,47 @@
+body{
+    background-color: darkblue;
+}
+form{
+    width: auto;
+    background-color: chocolate;
+    border: 5px solid yellow;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+}
+h1{
+    color: pink;
+}
+h2{
+    color: purple;
+}
+input{
+    width: 200px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+input:hover{
+    background-color: red;
+}
+button{
+    background-color: green;
+    color: blue;
+    padding: 10px;
+}
+button:hover{
+    border-radius: 10px;
+}
+label{
+     color: rgb(47, 250, 6);
+     font-size: 1.3rem;
+     margin: 10px;
+}
+.checkbox-group,.radio-group{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+}
